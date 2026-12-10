@@ -1,0 +1,25 @@
+# Core application
+pydantic>=2.7
+pydantic-settings>=2.3
+python-dotenv>=1.0
+httpx>=0.27
+PyGithub>=2.3
+atlassian-python-api>=3.41
+
+# Graph
+neo4j>=5.20
+
+# Extraction (local Llama 3 via any OpenAI-compatible server: Ollama / LM Studio / vLLM)
+llama-index-core>=0.12
+llama-index-llms-openai>=0.3
+
+# Temporal RAG synthesis
+langchain-core>=0.3
+langchain-openai>=0.2
+
+# API
+fastapi>=0.115
+uvicorn[standard]>=0.30
+
+# Tests
+pytest>=8.0

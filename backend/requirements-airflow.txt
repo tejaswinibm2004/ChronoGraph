@@ -1,0 +1,5 @@
+# Install in a separate Airflow environment (the DAGs live in airflow/dags/).
+apache-airflow>=2.10
+apache-airflow-providers-standard>=0.1
+# Reuse the pipeline code by adding /opt/chronograph/backend to PYTHONPATH.
+-r requirements.txt
