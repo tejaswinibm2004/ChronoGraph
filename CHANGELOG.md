@@ -1,0 +1,32 @@
+# Changelog
+
+## 16 Dec 2026
+
+- Tidied repository documentation and recorded the delivery timeline.
+- Confirmed the demo build, typecheck and API smoke tests pass.
+
+## 15 Dec 2026
+
+- Built the Next.js chat UI with timeline, temporal graph and citation views.
+- Added the in-memory graph engine, retrieval and narrative assembly.
+
+## 14 Dec 2026
+
+- Added Airflow ingestion/audit DAGs and pytest coverage.
+- Implemented the temporal RAG engine and FastAPI endpoints.
+
+## 13 Dec 2026
+
+- Set up Neo4j storage with timestamped Cypher upserts and subgraph queries.
+
+## 12 Dec 2026
+
+- Added LLM triple extraction with a deterministic rule-based fallback.
+
+## 11 Dec 2026
+
+- Defined domain models and Slack, GitHub and Jira connectors.
+
+## 10 Dec 2026
+
+- Initial project setup: README, Docker Compose and dependency files.
