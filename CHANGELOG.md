@@ -1,5 +1,9 @@
 # Changelog
 
+## 17 Dec 2026
+
+- Added a lightweight health endpoint to the Next.js API and documented it.
+
 ## 16 Dec 2026
 
 - Tidied repository documentation and recorded the delivery timeline.

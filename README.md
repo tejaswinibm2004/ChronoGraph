@@ -133,7 +133,7 @@ Canonical relations: `ADVOCATED_FOR`, `ARGUED_AGAINST`, `RAISED_CONCERN`, `SUPPO
 
 Response contains `answer` (summary, chronological sections, concerns, outcome), `citations`, `subgraph` (nodes, edges, evidence, time range) and `meta` (mode, latency, engine, follow-up flag).
 
-Other endpoints: `GET /api/graph` (index stats) and, on FastAPI, `GET /health`, `GET /graph`, `POST /ask`.
+Other endpoints: `GET /api/graph` (index stats), `GET /api/health` (status and active mode), and, on FastAPI, `GET /health`, `GET /graph`, `POST /ask`.
 
 ---
 
