@@ -8,6 +8,7 @@ import {
   MessageSquare,
   Quote,
 } from "lucide-react";
+import { formatDate } from "@/lib/chronograph/format";
 import type { EvidenceSource } from "@/lib/chronograph/types";
 
 interface CitationCardProps {
@@ -48,7 +49,6 @@ export function CitationCard({
   domId,
 }: CitationCardProps) {
   const meta = TYPE_META[source.type] ?? TYPE_META.jira;
-  const date = new Date(source.timestamp);
   return (
     <div
       id={domId ?? `citation-${source.id}`}
@@ -72,7 +72,7 @@ export function CitationCard({
             </span>
             <span className="text-[11px] font-medium text-slate-200">{source.author}</span>
             <span className="text-[10px] text-slate-500">
-              {date.toISOString().slice(0, 10)}
+              {formatDate(source.timestamp)}
             </span>
           </div>
           <p className="mt-1.5 truncate text-[12px] font-medium text-slate-200">

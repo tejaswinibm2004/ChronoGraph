@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { GitBranch, Info, Network } from "lucide-react";
+import { formatDate } from "@/lib/chronograph/format";
 import type { GraphNode, RelationType, SubgraphResult } from "@/lib/chronograph/types";
 import { EmptyState } from "./TimelineView";
 
@@ -162,7 +163,7 @@ export function GraphView({ subgraph, selectedNode, onSelectNode }: GraphViewPro
                 fontSize="10"
                 fontFamily="monospace"
               >
-                {new Date(t).toISOString().slice(0, 7)}
+                {formatDate(new Date(t).toISOString()).slice(0, 7)}
               </text>
             );
           })}

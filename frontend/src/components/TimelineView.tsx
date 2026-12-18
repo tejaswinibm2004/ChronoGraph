@@ -7,6 +7,7 @@ import {
   Milestone,
   Quote,
 } from "lucide-react";
+import { formatDate, formatMonthYear } from "@/lib/chronograph/format";
 import type { EvidenceSource, SubgraphResult } from "@/lib/chronograph/types";
 
 interface TimelineViewProps {
@@ -46,13 +47,12 @@ export function TimelineView({
   return (
     <div className="space-y-5 p-4">
       {[...grouped.entries()].sort().map(([key, items]) => {
-        const d = new Date(`${key}-01T00:00:00Z`);
         return (
           <div key={key}>
             <div className="mb-3 flex items-center gap-2">
               <Milestone size={13} className="text-sky-400" />
               <span className="text-[11px] font-semibold uppercase tracking-wider text-sky-300">
-                {d.toLocaleString("en-US", { month: "long", year: "numeric", timeZone: "UTC" })}
+                {formatMonthYear(`${key}-01T00:00:00Z`)}
               </span>
               <span className="h-px flex-1 bg-gradient-to-r from-slate-700 to-transparent" />
               <span className="font-mono text-[10px] text-slate-600">{items.length}</span>
@@ -78,7 +78,7 @@ export function TimelineView({
                       {ICONS[item.type]} {item.type}
                     </span>
                     <span className="text-[10px] text-slate-500">
-                      {item.timestamp.slice(0, 10)}
+                      {formatDate(item.timestamp)}
                     </span>
                     <span className="ml-auto truncate text-[10px] text-slate-500">
                       {item.author}
