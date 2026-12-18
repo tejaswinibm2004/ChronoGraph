@@ -103,6 +103,17 @@ export function GraphView({ subgraph, selectedNode, onSelectNode }: GraphViewPro
   labelNodes.add(focus ?? "");
   const selected: GraphNode | undefined = nodes.find((n) => n.id === selectedNode);
 
+  const evidenceItems = subgraph!.evidence;
+  const axisStart = Date.parse(evidenceItems[0]?.timestamp ?? "2023-01-01T00:00:00Z");
+  const axisEnd = Date.parse(
+    evidenceItems[evidenceItems.length - 1]?.timestamp ?? "2023-12-31T00:00:00Z",
+  );
+  const axisSpan = axisEnd - axisStart || 1;
+  const axisLabel = (t: number) =>
+    axisSpan < 45 * 86_400_000
+      ? formatDate(new Date(t).toISOString()).slice(5)
+      : new Date(t).toISOString().slice(0, 7);
+
   return (
     <div className="p-3">
       <div className="mb-3 flex flex-wrap items-center gap-1.5 px-1">
@@ -150,9 +161,7 @@ export function GraphView({ subgraph, selectedNode, onSelectNode }: GraphViewPro
           {/* time axis */}
           <line x1="64" y1="30" x2={WIDTH - 64} y2="30" stroke="#1e293b" strokeWidth="1" />
           {[0, 0.25, 0.5, 0.75, 1].map((p) => {
-            const t = (Date.parse(subgraph!.evidence[0]?.timestamp ?? "2023-01-01") ?? 0) +
-              p * (Date.parse(subgraph!.evidence.at(-1)?.timestamp ?? "2023-12-31") -
-                Date.parse(subgraph!.evidence[0]?.timestamp ?? "2023-01-01"));
+            const t = axisStart + p * axisSpan;
             return (
               <text
                 key={p}
@@ -163,7 +172,7 @@ export function GraphView({ subgraph, selectedNode, onSelectNode }: GraphViewPro
                 fontSize="10"
                 fontFamily="monospace"
               >
-                {formatDate(new Date(t).toISOString()).slice(0, 7)}
+                {axisLabel(t)}
               </text>
             );
           })}
