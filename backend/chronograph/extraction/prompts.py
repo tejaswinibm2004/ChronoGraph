@@ -12,6 +12,9 @@ Rules:
   CREATED_TICKET, DECIDED, MIGRATED_TO, MENTIONED, BLOCKED_BY.
 - Capture the author's stance: "I think we should use X" -> (author, ADVOCATED_FOR, X).
 - Capture concerns: "concerned about egress cost" -> (author, RAISED_CONCERN, Data gravity).
+- Canonicalise aliases: "Google Cloud" and "GCP" are one Technology named "GCP".
+- Prefer a specific relation over MENTIONED when a stance or action is clear.
+- Never repeat the same (subject, relation, object) triple within one artefact.
 - Return ONLY a JSON array. No prose, no markdown fences.
 
 Each item must follow this schema:
@@ -21,7 +24,8 @@ Each item must follow this schema:
   "relation": "<one of the labels above>",
   "object": "<canonical entity name>",
   "object_type": "<Person|Technology|Concept|System|Organization>",
-  "context": "<short verbatim quote from the artefact>"
+  "context": "<short verbatim quote from the artefact>",
+  "confidence": <number between 0 and 1>
 }
 """
 
