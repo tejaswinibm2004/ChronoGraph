@@ -13,6 +13,7 @@ export default function Home() {
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [lastQuestion, setLastQuestion] = useState("");
   const [stats, setStats] = useState<GraphStatsView | null>(null);
   const [subgraph, setSubgraph] = useState<SubgraphResult | null>(null);
   const [activeCitation, setActiveCitation] = useState<string | null>(null);
@@ -31,6 +32,7 @@ export default function Home() {
   const ask = useCallback(
     async (question: string) => {
       if (!question.trim() || loading) return;
+      setLastQuestion(question);
       setError(null);
       setLoading(true);
       setActiveCitation(null);
@@ -123,9 +125,23 @@ export default function Home() {
           <span className="flex items-center gap-2">
             <AlertCircle size={14} /> {error}
           </span>
-          <button onClick={() => setError(null)} aria-label="Dismiss error">
-            <X size={14} />
-          </button>
+          <div className="flex items-center gap-3">
+            <button
+              onClick={() => {
+                setError(null);
+                if (lastQuestion) {
+                  setMessages((prev) => prev.slice(0, -1));
+                  void ask(lastQuestion);
+                }
+              }}
+              className="rounded border border-rose-400/40 px-2 py-1 text-[11px] font-medium hover:bg-rose-500/20"
+            >
+              Try again
+            </button>
+            <button onClick={() => setError(null)} aria-label="Dismiss error">
+              <X size={14} />
+            </button>
+          </div>
         </div>
       )}
 
