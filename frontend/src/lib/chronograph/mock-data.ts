@@ -471,4 +471,5 @@ export const SAMPLE_QUESTIONS = [
   "What were the biggest data migration risks and how were they handled?",
   "How did security concerns shape the cloud decision?",
   "What happened after the cutover in October 2023?",
+  "How did we handle cloud cost overruns after the migration?",
 ];
