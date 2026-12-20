@@ -1,5 +1,19 @@
 # Changelog
 
+## 20 Dec 2026
+
+- Added a sample question about post-migration cost governance.
+
+## 19 Dec 2026
+
+- Added a retry action when a question fails.
+- Tightened the triple extraction prompt for cleaner entities.
+
+## 18 Dec 2026
+
+- Centralised date formatting across the chat, timeline and graph views.
+- Fixed graph axis labels for questions covering only a few weeks.
+
 ## 17 Dec 2026
 
 - Added a lightweight health endpoint to the Next.js API and documented it.
