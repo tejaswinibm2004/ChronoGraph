@@ -1,5 +1,9 @@
 # Changelog
 
+## 21 Dec 2026
+
+- Added a custom not-found page for broken links.
+
 ## 20 Dec 2026
 
 - Added a sample question about post-migration cost governance.
