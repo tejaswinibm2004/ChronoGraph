@@ -41,11 +41,11 @@ export function Header({
 
       <div className="flex items-center gap-2 sm:gap-3">
         <div className="hidden items-center gap-3 md:flex">
-          <span className="chip">
+          <span className="chip" title="Entities in the temporal graph">
             <Activity size={12} className="text-sky-400" />
             {nodeCount} nodes
           </span>
-          <span className="chip">
+          <span className="chip" title="Timestamped relationships in the graph">
             <GitBranch size={12} className="text-violet-400" />
             {edgeCount} relations
           </span>
