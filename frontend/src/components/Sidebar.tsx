@@ -75,6 +75,8 @@ export function Sidebar({ stats, onSample, onNew, open, onClose }: SidebarProps)
                 <button
                   key={q}
                   onClick={() => onSample(q)}
+                  aria-label={`Ask: ${q}`}
+                  title={`Ask: ${q}`}
                   className="group flex w-full items-start gap-2 rounded-lg border border-slate-800/70 bg-slate-900/40 p-3 text-left text-[12px] leading-relaxed text-slate-300 transition hover:border-sky-500/40 hover:bg-sky-500/5 hover:text-white"
                 >
                   <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded bg-slate-800 text-[10px] font-semibold text-slate-400 group-hover:bg-sky-500/20 group-hover:text-sky-300">

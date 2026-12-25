@@ -133,6 +133,8 @@ function WelcomeScreen({ onSample }: { onSample: (q: string) => void }) {
           <button
             key={q}
             onClick={() => onSample(q)}
+            aria-label={`Ask: ${q}`}
+            title={`Ask: ${q}`}
             className="group flex items-start gap-3 rounded-xl border border-slate-800/80 bg-slate-900/40 p-4 text-left transition hover:border-sky-500/40 hover:bg-sky-500/[0.06]"
           >
             <span className="grid h-6 w-6 shrink-0 place-items-center rounded-md bg-slate-800 font-mono text-[10px] text-slate-400 group-hover:bg-sky-500/20 group-hover:text-sky-300">
