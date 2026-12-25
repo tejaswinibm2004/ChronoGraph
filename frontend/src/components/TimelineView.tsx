@@ -7,7 +7,7 @@ import {
   Milestone,
   Quote,
 } from "lucide-react";
-import { formatDate, formatMonthYear } from "@/lib/chronograph/format";
+import { formatDate, formatMonthYear, formatTime } from "@/lib/chronograph/format";
 import type { EvidenceSource, SubgraphResult } from "@/lib/chronograph/types";
 
 interface TimelineViewProps {
@@ -62,6 +62,7 @@ export function TimelineView({
                 <button
                   key={item.id}
                   onClick={() => onSelectSource(item.id)}
+                  title={`${formatDate(item.timestamp)} · ${formatTime(item.timestamp)}`}
                   className={`relative block w-full rounded-lg border p-3 text-left transition ${
                     activeSource === item.id
                       ? "border-sky-500/60 bg-sky-500/[0.07]"
