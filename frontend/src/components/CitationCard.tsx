@@ -8,7 +8,7 @@ import {
   MessageSquare,
   Quote,
 } from "lucide-react";
-import { formatDate } from "@/lib/chronograph/format";
+import { formatDate, formatTime } from "@/lib/chronograph/format";
 import type { EvidenceSource } from "@/lib/chronograph/types";
 
 interface CitationCardProps {
@@ -71,7 +71,10 @@ export function CitationCard({
               {meta.icon} {meta.label}
             </span>
             <span className="text-[11px] font-medium text-slate-200">{source.author}</span>
-            <span className="text-[10px] text-slate-500">
+            <span
+              className="text-[10px] text-slate-500"
+              title={`${formatDate(source.timestamp)} · ${formatTime(source.timestamp)}`}
+            >
               {formatDate(source.timestamp)}
             </span>
           </div>
