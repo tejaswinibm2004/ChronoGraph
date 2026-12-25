@@ -66,10 +66,16 @@ export function InsightPanel({
           </div>
         </div>
 
-        <div className="flex shrink-0 gap-1 border-b border-slate-800/80 px-3 py-2">
+        <div
+          role="tablist"
+          aria-label="Investigation views"
+          className="flex shrink-0 gap-1 border-b border-slate-800/80 px-3 py-2"
+        >
           {TABS.map((t) => (
             <button
               key={t.id}
+              role="tab"
+              aria-selected={tab === t.id}
               onClick={() => setTab(t.id)}
               className={`flex flex-1 items-center justify-center gap-1.5 rounded-md px-2 py-1.5 text-[11px] font-medium transition ${
                 tab === t.id
