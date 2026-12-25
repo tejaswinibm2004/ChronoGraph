@@ -68,6 +68,9 @@ export function ChatPanel({
         <div className="mx-auto max-w-4xl">
           <div className="flex items-end gap-2 rounded-xl border border-slate-700/70 bg-slate-900/70 p-2 shadow-xl shadow-black/20 focus-within:border-sky-500/50">
             <textarea
+              id="question-input"
+              aria-label="Ask a question about the project history"
+              aria-describedby="question-hint"
               value={input}
               onChange={(e) => setInput(e.target.value)}
               onKeyDown={(e) => {
@@ -95,7 +98,7 @@ export function ChatPanel({
               </button>
             )}
           </div>
-          <p className="mt-2 text-center text-[10px] text-slate-600">
+          <p id="question-hint" className="mt-2 text-center text-[10px] text-slate-600">
             ChronoGraph traverses a temporal knowledge graph — every answer is
             grounded in Slack, Git and Jira evidence. Enter to send · Shift+Enter for newline.
           </p>
