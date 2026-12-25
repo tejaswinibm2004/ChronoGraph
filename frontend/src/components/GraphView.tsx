@@ -127,6 +127,7 @@ export function GraphView({ subgraph, selectedNode, onSelectNode }: GraphViewPro
           <button
             key={r}
             onClick={() => setRelationFilter(r)}
+            title={`Filter by ${r.replaceAll("_", " ").toLowerCase()}`}
             className={`inline-flex items-center gap-1.5 rounded-full border px-2 py-1 text-[9px] font-medium transition ${
               relationFilter === r
                 ? "border-sky-500/50 bg-sky-500/10 text-sky-200"
