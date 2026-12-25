@@ -11,3 +11,7 @@ export function formatMonthYear(iso: string): string {
     timeZone: "UTC",
   });
 }
+
+export function formatTime(iso: string): string {
+  return `${new Date(iso).toISOString().slice(11, 16)} UTC`;
+}
