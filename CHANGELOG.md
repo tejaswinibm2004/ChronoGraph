@@ -1,5 +1,9 @@
 # Changelog
 
+## 25 Dec 2026
+
+- Polished timestamps, tooltips and accessibility labels across the UI.
+
 ## 21 Dec 2026
 
 - Added a custom not-found page for broken links.
