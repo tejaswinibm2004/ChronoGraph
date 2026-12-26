@@ -1,5 +1,9 @@
 # Changelog
 
+## 26 Dec 2026
+
+- Announced loading and error states to assistive technologies.
+
 ## 25 Dec 2026
 
 - Polished timestamps, tooltips and accessibility labels across the UI.

@@ -178,7 +178,11 @@ function LoadingState() {
       <div className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-gradient-to-br from-sky-400 to-indigo-500 text-white">
         <Sparkles size={15} className="animate-pulse" />
       </div>
-      <div className="flex items-center gap-3 rounded-lg border border-slate-800 bg-slate-900/40 px-4 py-3">
+      <div
+      role="status"
+      aria-live="polite"
+      className="flex items-center gap-3 rounded-lg border border-slate-800 bg-slate-900/40 px-4 py-3"
+    >
         <span className="flex gap-1">
           {[0, 1, 2].map((i) => (
             <span

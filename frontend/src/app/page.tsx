@@ -121,7 +121,10 @@ export default function Home() {
       />
 
       {error && (
-        <div className="flex items-center justify-between border-b border-rose-500/30 bg-rose-500/10 px-6 py-2 text-[12px] text-rose-200">
+        <div
+          role="alert"
+          className="flex items-center justify-between border-b border-rose-500/30 bg-rose-500/10 px-6 py-2 text-[12px] text-rose-200"
+        >
           <span className="flex items-center gap-2">
             <AlertCircle size={14} /> {error}
           </span>
