@@ -26,6 +26,14 @@ The chat returns a cited forensic report. The right-hand panel lets you inspect 
 npm run build      # production build (verified)
 ```
 
+### Quick tips
+
+- Press **Enter** to send a question, or **Shift+Enter** to start a new line.
+- Click any inline `[n]` citation to highlight the exact Slack message, PR or ticket it came from.
+- Use the **Graph** tab to filter by relationship type, and click a node to see its role and first/last appearance.
+- Follow-up questions keep the previous answer's evidence in context, so "what about the security gate?" works naturally.
+- Use **New investigation** in the sidebar to start a fresh conversation at any time.
+
 ---
 
 ## Quick start — production stack

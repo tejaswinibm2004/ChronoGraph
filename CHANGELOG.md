@@ -1,5 +1,9 @@
 # Changelog
 
+## 27 Dec 2026
+
+- Added quick usage tips to the README for chat, citations and graph filters.
+
 ## 26 Dec 2026
 
 - Announced loading and error states to assistive technologies.
