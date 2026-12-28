@@ -1,5 +1,9 @@
 # Changelog
 
+## 28 Dec 2026
+
+- Added a `/` shortcut to focus the question box from anywhere in the app.
+
 ## 27 Dec 2026
 
 - Added quick usage tips to the README for chat, citations and graph filters.

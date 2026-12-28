@@ -27,6 +27,7 @@ export function ChatPanel({
 }: ChatPanelProps) {
   const [input, setInput] = useState("");
   const scrollRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLTextAreaElement>(null);
 
   useEffect(() => {
     scrollRef.current?.scrollTo({
@@ -34,6 +35,18 @@ export function ChatPanel({
       behavior: "smooth",
     });
   }, [messages, loading]);
+
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      const tag = (event.target as HTMLElement | null)?.tagName;
+      if (event.key !== "/" || event.ctrlKey || event.metaKey || event.altKey) return;
+      if (tag === "INPUT" || tag === "TEXTAREA") return;
+      event.preventDefault();
+      inputRef.current?.focus();
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
 
   const submit = () => {
     const value = input.trim();
@@ -68,6 +81,7 @@ export function ChatPanel({
         <div className="mx-auto max-w-4xl">
           <div className="flex items-end gap-2 rounded-xl border border-slate-700/70 bg-slate-900/70 p-2 shadow-xl shadow-black/20 focus-within:border-sky-500/50">
             <textarea
+              ref={inputRef}
               id="question-input"
               aria-label="Ask a question about the project history"
               aria-describedby="question-hint"

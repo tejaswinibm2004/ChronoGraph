@@ -28,7 +28,7 @@ npm run build      # production build (verified)
 
 ### Quick tips
 
-- Press **Enter** to send a question, or **Shift+Enter** to start a new line.
+- Press **/** anywhere to jump to the question box, **Enter** to send, or **Shift+Enter** for a new line.
 - Click any inline `[n]` citation to highlight the exact Slack message, PR or ticket it came from.
 - Use the **Graph** tab to filter by relationship type, and click a node to see its role and first/last appearance.
 - Follow-up questions keep the previous answer's evidence in context, so "what about the security gate?" works naturally.
