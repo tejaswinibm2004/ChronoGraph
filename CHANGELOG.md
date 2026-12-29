@@ -1,5 +1,9 @@
 # Changelog
 
+## 29 Dec 2026
+
+- Added an Escape-key shortcut to clear the question box.
+
 ## 28 Dec 2026
 
 - Added a `/` shortcut to focus the question box from anywhere in the app.

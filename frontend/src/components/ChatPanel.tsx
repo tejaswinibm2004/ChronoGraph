@@ -91,6 +91,9 @@ export function ChatPanel({
                 if (e.key === "Enter" && !e.shiftKey) {
                   e.preventDefault();
                   submit();
+                } else if (e.key === "Escape") {
+                  setInput("");
+                  e.currentTarget.blur();
                 }
               }}
               rows={1}
