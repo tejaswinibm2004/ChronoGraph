@@ -1,5 +1,9 @@
 # Changelog
 
+## 30 Dec 2026
+
+- Added unit tests for the ISO time and lookback helpers.
+
 ## 29 Dec 2026
 
 - Added an Escape-key shortcut to clear the question box.
