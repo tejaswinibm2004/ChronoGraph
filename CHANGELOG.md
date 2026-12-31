@@ -1,5 +1,9 @@
 # Changelog
 
+## 31 Dec 2026
+
+- Added validation tests for the core Pydantic models.
+
 ## 30 Dec 2026
 
 - Added unit tests for the ISO time and lookback helpers.
