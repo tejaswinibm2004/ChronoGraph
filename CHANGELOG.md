@@ -1,5 +1,9 @@
 # Changelog
 
+## 01 Jan 2027
+
+- Documented the next set of roadmap items for the project.
+
 ## 31 Dec 2026
 
 - Added validation tests for the core Pydantic models.

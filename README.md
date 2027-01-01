@@ -160,6 +160,13 @@ pytest -q
 
 ---
 
+## Roadmap
+
+- Point the UI at a live Neo4j + GPT-4o deployment with `CHRONOGRAPH_API_URL`.
+- Add community summarisation so a whole month of debate becomes one paragraph.
+- Extend ingestion to Slack thread replies and inline PR review comments.
+- Allow exporting a forensic answer and its citation trail as Markdown.
+
 ## Notes
 
 - The demo corpus is synthetic and mirrors the numbers in the narrative (34% AWS cost growth, 42 TB backfill, $48k egress, 19% post-cutover saving).
