@@ -1,5 +1,9 @@
 # Changelog
 
+## 02 Jan 2027
+
+- Labelled the mobile sidebar and lens close buttons for screen readers.
+
 ## 01 Jan 2027
 
 - Documented the next set of roadmap items for the project.

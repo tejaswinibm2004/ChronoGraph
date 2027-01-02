@@ -60,7 +60,11 @@ export function InsightPanel({
             )}
           </div>
           <div className="flex items-center gap-1">
-            <button onClick={onClose} className="btn-ghost !px-2 !py-1.5 xl:hidden">
+            <button
+              onClick={onClose}
+              aria-label="Close investigation lens"
+              className="btn-ghost !px-2 !py-1.5 xl:hidden"
+            >
               <X size={15} />
             </button>
           </div>

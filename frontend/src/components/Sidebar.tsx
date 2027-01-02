@@ -55,7 +55,11 @@ export function Sidebar({ stats, onSample, onNew, open, onClose }: SidebarProps)
       >
         <div className="flex h-16 items-center justify-between border-b border-slate-800/80 px-5 lg:hidden">
           <span className="text-sm font-semibold">Workspace</span>
-          <button onClick={onClose} className="btn-ghost !px-2 !py-2">
+          <button
+            onClick={onClose}
+            aria-label="Close workspace sidebar"
+            className="btn-ghost !px-2 !py-2"
+          >
             <X size={16} />
           </button>
         </div>
